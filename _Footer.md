@@ -1,0 +1,1 @@
+[Facebook](https://www.facebook.com/alamnaryab)  [Linkedin](https://pk.linkedin.com/in/alamnaryab)
